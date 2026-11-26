@@ -1,34 +1,47 @@
-Creative Agency Website
+# 🎨 Creative Agency Template
 
-A responsive Creative Agency website built using HTML and CSS.
+A multi-page creative agency website built with **pure HTML and CSS**, as part of my Computer Science studies at Karary University.
 
-Project Overview
+## ✨ Features
 
-This project is a front-end website for a creative agency, featuring multiple sections to showcase services, portfolio, team members, pricing plans, and contact information.
+- Hero section with bold call-to-action
+- About section with feature cards
+- Featured works gallery
+- "What we offer" services grid (6 services)
+- "Why choose us" section
+- Pricing table
+- Team section and testimonials
+- Recent news (blog) cards
+- Contact section (phone, email, location)
+- Separate blog post page (`Blog-post.html`)
+- Responsive layout using media queries
 
-Features
+## 🛠️ Built With
 
-- Home section
-- About section
-- Portfolio section
-- Services section
-- Pricing section
-- Team section
-- Blog Post Page
-- Contact section
+- HTML5
+- CSS3 (Flexbox, Media Queries)
+- [Font Awesome 4.7](https://fontawesome.com/v4/) for icons
+- [Google Fonts](https://fonts.google.com/) (Montserrat, Varela Round)
 
-Technologies Used
+## 📁 Project Structure
 
-- HTML
-- CSS
+```
+creative-agency-template/
+├── index.html
+├── Blog-post.html
+├── style.css
+└── images/
+```
 
-Project Structure
+## 🚀 Getting Started
 
-- "index.html" – Main website page
-- "Blog-post.html" – Blog post page
-- "style.css" – Stylesheet file
-- "images/" – Project images
+1. Clone the repo:
+   ```bash
+   git clone https://github.com/mohmmedanwar16112006@gmail.com/creative-agency-template.git
+   ```
+2. Open `index.html` in your browser.
 
-Author
+## 👤 Author
 
-Mohammed Anwar
+**Mohammed Anwar**
+First-year Computer Science student, Karary University
